@@ -1,0 +1,5 @@
+ENTREGA FÁCIL MOBILE — edição estática
+
+Publique apenas os cinco arquivos index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png em uma hospedagem estática HTTPS autorizada. Não publique listas, backups, fotos, chaves ou dados de clientes. Não precisa de servidor Python. No iPhone abra a URL HTTPS no Safari e escolha Compartilhar > Adicionar à Tela de Início > Abrir como App da Web (se disponível).
+
+Cadastro, câmera/galeria, OCR experimental e lote, recorte, relatórios, backup, ordenação e links do Maps mantidos. OCR depende de internet e de biblioteca externa; links do Maps sem chave. Confira endereços e use navegação somente por adulto habilitado. Roteamento por distância real continua exigindo coordenadas e serviço OSRM configurado. Lista local por navegador; não há sincronização automática nem servidor de dados nesta edição. Transfira pelo backup JSON de forma privada. Teste com dados fictícios antes de usar. Não testado em iPhone físico.
